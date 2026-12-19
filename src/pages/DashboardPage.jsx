@@ -1,0 +1,30 @@
+import { Link, useParams } from 'react-router-dom';
+import ComparisonSummary from '../components/ComparisonSummary';
+import FeedbackMessage from '../components/FeedbackMessage';
+import useLocalData from '../hooks/useLocalData';
+import useVehicleUsage from '../hooks/useVehicleUsage';
+import { calculateCombustionMonthlyCost, calculateElectricMonthlyCost, calculateMonthlySavings, calculatePayback } from '../utils/calculations';
+
+export default function DashboardPage() {
+  const { vehicleId } = useParams();
+  const { data, loading, error } = useLocalData();
+  const [usage] = useVehicleUsage();
+  if (loading) return <FeedbackMessage type="loading" title="Montando comparação" message="Calculando resultados locais..." />;
+  if (error) return <FeedbackMessage type="error" title="Erro ao carregar comparação" message={error} />;
+  const fossilVehicle = data.fossilVehicles.find((vehicle) => vehicle.id === usage.vehicleId);
+  const electricVehicle = data.electricVehicles.find((vehicle) => vehicle.id === vehicleId);
+  const tariff = data.tariffs.find((item) => item.stateCode === usage.stateCode);
+  if (!fossilVehicle || !electricVehicle || !tariff || !usage.monthlyMileageKm) return (
+    <section className="page"><FeedbackMessage type="empty" title="Dados insuficientes" message="Informe o veículo atual e a rodagem antes de abrir o dashboard." /><Link className="secondary-button" to="/">Informar meus dados</Link></section>
+  );
+  const combustion = calculateCombustionMonthlyCost(Number(usage.monthlyMileageKm), fossilVehicle.consumptionKmPerLiter, tariff.fuelPricePerLiter);
+  const electric = calculateElectricMonthlyCost(Number(usage.monthlyMileageKm), electricVehicle.consumptionMjPerKm, tariff.electricPricePerKwh);
+  const savings = calculateMonthlySavings(combustion, electric);
+  const payback = calculatePayback(electricVehicle.purchasePrice, savings);
+  return (
+    <section className="page dashboard-page">
+      <div className="dashboard-heading"><div><p className="eyebrow">Comparativo mensal</p><h1>{fossilVehicle.model} para {electricVehicle.manufacturer} {electricVehicle.model}</h1></div><Link className="secondary-button" to="/electricos">Alterar opção</Link></div>
+      <ComparisonSummary comparison={{ combustionMonthlyCost:combustion, electricMonthlyCost:electric, monthlySavings:savings, paybackMonths:payback, comfortIndex:electricVehicle.comfortIndex, performanceIndex:electricVehicle.performanceIndex }} />
+    </section>
+  );
+}

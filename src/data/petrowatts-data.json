@@ -1,0 +1,16 @@
+{
+  "fossilVehicles": [
+    {"id":"onix-2023","manufacturer":"Chevrolet","model":"Onix","year":2023,"fuelType":"gasoline","consumptionKmPerLiter":12.5,"imageUrl":"/vehicles/onix.svg"},
+    {"id":"hb20-2022","manufacturer":"Hyundai","model":"HB20","year":2022,"fuelType":"gasoline","consumptionKmPerLiter":11.8,"imageUrl":"/vehicles/hb20.svg"}
+  ],
+  "electricVehicles": [
+    {"id":"byd-dolphin","manufacturer":"BYD","model":"Dolphin","purchasePrice":149800,"consumptionMjPerKm":0.60,"comfortIndex":82,"performanceIndex":78,"autonomyIndex":79,"resaleReference":120000,"imageUrl":"/vehicles/dolphin.svg"},
+    {"id":"volvo-ex30","manufacturer":"Volvo","model":"EX30","purchasePrice":229950,"consumptionMjPerKm":0.66,"comfortIndex":91,"performanceIndex":88,"autonomyIndex":76,"resaleReference":195000,"imageUrl":"/vehicles/ex30.svg"},
+    {"id":"gwm-ora","manufacturer":"GWM","model":"Ora 03","purchasePrice":149000,"consumptionMjPerKm":0.64,"comfortIndex":80,"performanceIndex":75,"autonomyIndex":74,"resaleReference":118000,"imageUrl":"/vehicles/ora.svg"}
+  ],
+  "tariffs": [
+    {"stateCode":"SP","fuelPricePerLiter":5.89,"electricPricePerKwh":0.82},
+    {"stateCode":"RJ","fuelPricePerLiter":6.12,"electricPricePerKwh":0.91},
+    {"stateCode":"MG","fuelPricePerLiter":5.76,"electricPricePerKwh":0.79}
+  ]
+}
