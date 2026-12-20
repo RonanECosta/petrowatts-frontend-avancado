@@ -1,0 +1,12 @@
+info:
+  name: Introdução
+  type: http
+  seq: 1
+http:
+  method: GET
+  url: "{{baseUrl}}/"
+settings:
+  encodeUrl: true
+docs: |-
+  Rota React Router: `/`. O navegador renderiza IntroductionPage depois de
+  carregar o shell e o JavaScript da aplicação.

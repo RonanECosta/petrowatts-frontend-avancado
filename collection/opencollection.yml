@@ -1,0 +1,7 @@
+opencollection: 1.0.0
+info:
+  name: Petrowatts Frontend
+  version: 1.0.0
+extensions:
+  bruno:
+    defaultEnvironment: Local

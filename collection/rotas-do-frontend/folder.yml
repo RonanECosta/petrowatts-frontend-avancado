@@ -1,0 +1,7 @@
+info:
+  name: Rotas do frontend
+  type: folder
+  seq: 1
+docs: |-
+  Estas chamadas GET verificam o shell HTML servido localmente. A renderização
+  de cada rota é feita no navegador pelo React Router.

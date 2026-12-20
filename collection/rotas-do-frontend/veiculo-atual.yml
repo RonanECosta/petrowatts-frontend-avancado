@@ -1,0 +1,12 @@
+info:
+  name: Veículo atual
+  type: http
+  seq: 2
+http:
+  method: GET
+  url: "{{baseUrl}}/veiculo-atual"
+settings:
+  encodeUrl: true
+docs: |-
+  Rota React Router: `/veiculo-atual`. O servidor entrega o shell da SPA; a
+  tela VehicleDataPage é renderizada pelo React no navegador.
