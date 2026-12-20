@@ -1,0 +1,1523 @@
+[
+  {
+    "id": "combustion-1",
+    "manufacturer": "Volkswagen",
+    "model": "Gol 1.0",
+    "year": 2014,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.9,
+    "resaleValue": 39906.1
+  },
+  {
+    "id": "combustion-2",
+    "manufacturer": "Volkswagen",
+    "model": "Gol 1.0",
+    "year": 2015,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.9,
+    "resaleValue": 42500.0
+  },
+  {
+    "id": "combustion-3",
+    "manufacturer": "Volkswagen",
+    "model": "Gol 1.0",
+    "year": 2016,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.9,
+    "resaleValue": 45262.5
+  },
+  {
+    "id": "combustion-4",
+    "manufacturer": "Volkswagen",
+    "model": "Gol 1.0",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.9,
+    "resaleValue": 48204.56
+  },
+  {
+    "id": "combustion-5",
+    "manufacturer": "Volkswagen",
+    "model": "Gol 1.0",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.9,
+    "resaleValue": 51337.86
+  },
+  {
+    "id": "combustion-6",
+    "manufacturer": "Volkswagen",
+    "model": "Gol 1.0",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.9,
+    "resaleValue": 54674.82
+  },
+  {
+    "id": "combustion-7",
+    "manufacturer": "Volkswagen",
+    "model": "Gol 1.0",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.9,
+    "resaleValue": 58228.68
+  },
+  {
+    "id": "combustion-8",
+    "manufacturer": "Volkswagen",
+    "model": "Gol 1.0",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.9,
+    "resaleValue": 62013.55
+  },
+  {
+    "id": "combustion-9",
+    "manufacturer": "Volkswagen",
+    "model": "Gol 1.0",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.9,
+    "resaleValue": 66044.43
+  },
+  {
+    "id": "combustion-10",
+    "manufacturer": "Volkswagen",
+    "model": "Gol 1.0",
+    "year": 2023,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.9,
+    "resaleValue": 70337.32
+  },
+  {
+    "id": "combustion-11",
+    "manufacturer": "Chevrolet",
+    "model": "Onix 1.0",
+    "year": 2014,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.5,
+    "resaleValue": 42597.31
+  },
+  {
+    "id": "combustion-12",
+    "manufacturer": "Chevrolet",
+    "model": "Onix 1.0",
+    "year": 2015,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.5,
+    "resaleValue": 45366.13
+  },
+  {
+    "id": "combustion-13",
+    "manufacturer": "Chevrolet",
+    "model": "Onix 1.0",
+    "year": 2016,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.5,
+    "resaleValue": 48314.93
+  },
+  {
+    "id": "combustion-14",
+    "manufacturer": "Chevrolet",
+    "model": "Onix 1.0",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.5,
+    "resaleValue": 51455.4
+  },
+  {
+    "id": "combustion-15",
+    "manufacturer": "Chevrolet",
+    "model": "Onix 1.0",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.5,
+    "resaleValue": 54800.0
+  },
+  {
+    "id": "combustion-16",
+    "manufacturer": "Chevrolet",
+    "model": "Onix 1.0",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.5,
+    "resaleValue": 58362.0
+  },
+  {
+    "id": "combustion-17",
+    "manufacturer": "Chevrolet",
+    "model": "Onix 1.0",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.5,
+    "resaleValue": 62155.53
+  },
+  {
+    "id": "combustion-18",
+    "manufacturer": "Chevrolet",
+    "model": "Onix 1.0",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.5,
+    "resaleValue": 66195.64
+  },
+  {
+    "id": "combustion-19",
+    "manufacturer": "Chevrolet",
+    "model": "Onix 1.0",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.5,
+    "resaleValue": 70498.36
+  },
+  {
+    "id": "combustion-20",
+    "manufacturer": "Chevrolet",
+    "model": "Onix 1.0",
+    "year": 2023,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.5,
+    "resaleValue": 75080.75
+  },
+  {
+    "id": "combustion-21",
+    "manufacturer": "Chevrolet",
+    "model": "Onix 1.0",
+    "year": 2024,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.5,
+    "resaleValue": 79961.0
+  },
+  {
+    "id": "combustion-22",
+    "manufacturer": "Hyundai",
+    "model": "HB20 1.0",
+    "year": 2014,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.6,
+    "resaleValue": 45473.4
+  },
+  {
+    "id": "combustion-23",
+    "manufacturer": "Hyundai",
+    "model": "HB20 1.0",
+    "year": 2015,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.6,
+    "resaleValue": 48429.17
+  },
+  {
+    "id": "combustion-24",
+    "manufacturer": "Hyundai",
+    "model": "HB20 1.0",
+    "year": 2016,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.6,
+    "resaleValue": 51577.07
+  },
+  {
+    "id": "combustion-25",
+    "manufacturer": "Hyundai",
+    "model": "HB20 1.0",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.6,
+    "resaleValue": 54929.58
+  },
+  {
+    "id": "combustion-26",
+    "manufacturer": "Hyundai",
+    "model": "HB20 1.0",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.6,
+    "resaleValue": 58500.0
+  },
+  {
+    "id": "combustion-27",
+    "manufacturer": "Hyundai",
+    "model": "HB20 1.0",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.6,
+    "resaleValue": 62302.5
+  },
+  {
+    "id": "combustion-28",
+    "manufacturer": "Hyundai",
+    "model": "HB20 1.0",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.6,
+    "resaleValue": 66352.16
+  },
+  {
+    "id": "combustion-29",
+    "manufacturer": "Hyundai",
+    "model": "HB20 1.0",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.6,
+    "resaleValue": 70665.05
+  },
+  {
+    "id": "combustion-30",
+    "manufacturer": "Hyundai",
+    "model": "HB20 1.0",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.6,
+    "resaleValue": 75258.28
+  },
+  {
+    "id": "combustion-31",
+    "manufacturer": "Hyundai",
+    "model": "HB20 1.0",
+    "year": 2023,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.6,
+    "resaleValue": 80150.07
+  },
+  {
+    "id": "combustion-32",
+    "manufacturer": "Hyundai",
+    "model": "HB20 1.0",
+    "year": 2024,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.6,
+    "resaleValue": 85359.82
+  },
+  {
+    "id": "combustion-33",
+    "manufacturer": "Fiat",
+    "model": "Palio 1.0",
+    "year": 2014,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.7,
+    "resaleValue": 34296.55
+  },
+  {
+    "id": "combustion-34",
+    "manufacturer": "Fiat",
+    "model": "Palio 1.0",
+    "year": 2015,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.7,
+    "resaleValue": 36525.82
+  },
+  {
+    "id": "combustion-35",
+    "manufacturer": "Fiat",
+    "model": "Palio 1.0",
+    "year": 2016,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.7,
+    "resaleValue": 38900.0
+  },
+  {
+    "id": "combustion-36",
+    "manufacturer": "Fiat",
+    "model": "Palio 1.0",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.7,
+    "resaleValue": 41428.5
+  },
+  {
+    "id": "combustion-37",
+    "manufacturer": "Fiat",
+    "model": "Uno 1.0",
+    "year": 2014,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.2,
+    "resaleValue": 32700.04
+  },
+  {
+    "id": "combustion-38",
+    "manufacturer": "Fiat",
+    "model": "Uno 1.0",
+    "year": 2015,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.2,
+    "resaleValue": 34825.54
+  },
+  {
+    "id": "combustion-39",
+    "manufacturer": "Fiat",
+    "model": "Uno 1.0",
+    "year": 2016,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.2,
+    "resaleValue": 37089.2
+  },
+  {
+    "id": "combustion-40",
+    "manufacturer": "Fiat",
+    "model": "Uno 1.0",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.2,
+    "resaleValue": 39500.0
+  },
+  {
+    "id": "combustion-41",
+    "manufacturer": "Fiat",
+    "model": "Uno 1.0",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.2,
+    "resaleValue": 42067.5
+  },
+  {
+    "id": "combustion-42",
+    "manufacturer": "Fiat",
+    "model": "Uno 1.0",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.2,
+    "resaleValue": 44801.89
+  },
+  {
+    "id": "combustion-43",
+    "manufacturer": "Fiat",
+    "model": "Uno 1.0",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.2,
+    "resaleValue": 47714.01
+  },
+  {
+    "id": "combustion-44",
+    "manufacturer": "Fiat",
+    "model": "Uno 1.0",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.2,
+    "resaleValue": 50815.42
+  },
+  {
+    "id": "combustion-45",
+    "manufacturer": "Ford",
+    "model": "Ka 1.0",
+    "year": 2014,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.0,
+    "resaleValue": 34435.41
+  },
+  {
+    "id": "combustion-46",
+    "manufacturer": "Ford",
+    "model": "Ka 1.0",
+    "year": 2015,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.0,
+    "resaleValue": 36673.71
+  },
+  {
+    "id": "combustion-47",
+    "manufacturer": "Ford",
+    "model": "Ka 1.0",
+    "year": 2016,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.0,
+    "resaleValue": 39057.51
+  },
+  {
+    "id": "combustion-48",
+    "manufacturer": "Ford",
+    "model": "Ka 1.0",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.0,
+    "resaleValue": 41596.24
+  },
+  {
+    "id": "combustion-49",
+    "manufacturer": "Ford",
+    "model": "Ka 1.0",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.0,
+    "resaleValue": 44300.0
+  },
+  {
+    "id": "combustion-50",
+    "manufacturer": "Ford",
+    "model": "Ka 1.0",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.0,
+    "resaleValue": 47179.5
+  },
+  {
+    "id": "combustion-51",
+    "manufacturer": "Ford",
+    "model": "Ka 1.0",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.0,
+    "resaleValue": 50246.17
+  },
+  {
+    "id": "combustion-52",
+    "manufacturer": "Ford",
+    "model": "Ka 1.0",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.0,
+    "resaleValue": 53512.17
+  },
+  {
+    "id": "combustion-53",
+    "manufacturer": "Renault",
+    "model": "Kwid 1.0",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.9,
+    "resaleValue": 35883.53
+  },
+  {
+    "id": "combustion-54",
+    "manufacturer": "Renault",
+    "model": "Kwid 1.0",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.9,
+    "resaleValue": 38215.96
+  },
+  {
+    "id": "combustion-55",
+    "manufacturer": "Renault",
+    "model": "Kwid 1.0",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.9,
+    "resaleValue": 40700.0
+  },
+  {
+    "id": "combustion-56",
+    "manufacturer": "Renault",
+    "model": "Kwid 1.0",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.9,
+    "resaleValue": 43345.5
+  },
+  {
+    "id": "combustion-57",
+    "manufacturer": "Renault",
+    "model": "Kwid 1.0",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.9,
+    "resaleValue": 46162.96
+  },
+  {
+    "id": "combustion-58",
+    "manufacturer": "Renault",
+    "model": "Kwid 1.0",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.9,
+    "resaleValue": 49163.55
+  },
+  {
+    "id": "combustion-59",
+    "manufacturer": "Renault",
+    "model": "Kwid 1.0",
+    "year": 2023,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.9,
+    "resaleValue": 52359.18
+  },
+  {
+    "id": "combustion-60",
+    "manufacturer": "Renault",
+    "model": "Kwid 1.0",
+    "year": 2024,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 13.9,
+    "resaleValue": 55762.53
+  },
+  {
+    "id": "combustion-61",
+    "manufacturer": "Fiat",
+    "model": "Argo 1.0",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 48815.89
+  },
+  {
+    "id": "combustion-62",
+    "manufacturer": "Fiat",
+    "model": "Argo 1.0",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 51988.92
+  },
+  {
+    "id": "combustion-63",
+    "manufacturer": "Fiat",
+    "model": "Argo 1.0",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 55368.2
+  },
+  {
+    "id": "combustion-64",
+    "manufacturer": "Fiat",
+    "model": "Argo 1.0",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 58967.14
+  },
+  {
+    "id": "combustion-65",
+    "manufacturer": "Fiat",
+    "model": "Argo 1.0",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 62800.0
+  },
+  {
+    "id": "combustion-66",
+    "manufacturer": "Fiat",
+    "model": "Argo 1.0",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 66882.0
+  },
+  {
+    "id": "combustion-67",
+    "manufacturer": "Fiat",
+    "model": "Argo 1.0",
+    "year": 2023,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 71229.33
+  },
+  {
+    "id": "combustion-68",
+    "manufacturer": "Fiat",
+    "model": "Argo 1.0",
+    "year": 2024,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 75859.24
+  },
+  {
+    "id": "combustion-69",
+    "manufacturer": "Volkswagen",
+    "model": "Polo 1.0",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.2,
+    "resaleValue": 56128.86
+  },
+  {
+    "id": "combustion-70",
+    "manufacturer": "Volkswagen",
+    "model": "Polo 1.0",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.2,
+    "resaleValue": 59777.24
+  },
+  {
+    "id": "combustion-71",
+    "manufacturer": "Volkswagen",
+    "model": "Polo 1.0",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.2,
+    "resaleValue": 63662.76
+  },
+  {
+    "id": "combustion-72",
+    "manufacturer": "Volkswagen",
+    "model": "Polo 1.0",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.2,
+    "resaleValue": 67800.84
+  },
+  {
+    "id": "combustion-73",
+    "manufacturer": "Volkswagen",
+    "model": "Polo 1.0",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.2,
+    "resaleValue": 72207.9
+  },
+  {
+    "id": "combustion-74",
+    "manufacturer": "Volkswagen",
+    "model": "Polo 1.0",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.2,
+    "resaleValue": 76901.41
+  },
+  {
+    "id": "combustion-75",
+    "manufacturer": "Volkswagen",
+    "model": "Polo 1.0",
+    "year": 2023,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.2,
+    "resaleValue": 81900.0
+  },
+  {
+    "id": "combustion-76",
+    "manufacturer": "Volkswagen",
+    "model": "Polo 1.0",
+    "year": 2024,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.2,
+    "resaleValue": 87223.5
+  },
+  {
+    "id": "combustion-77",
+    "manufacturer": "Toyota",
+    "model": "Corolla 2.0",
+    "year": 2014,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.6,
+    "resaleValue": 81543.14
+  },
+  {
+    "id": "combustion-78",
+    "manufacturer": "Toyota",
+    "model": "Corolla 2.0",
+    "year": 2015,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.6,
+    "resaleValue": 86843.44
+  },
+  {
+    "id": "combustion-79",
+    "manufacturer": "Toyota",
+    "model": "Corolla 2.0",
+    "year": 2016,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.6,
+    "resaleValue": 92488.26
+  },
+  {
+    "id": "combustion-80",
+    "manufacturer": "Toyota",
+    "model": "Corolla 2.0",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.6,
+    "resaleValue": 98587.67
+  },
+  {
+    "id": "combustion-81",
+    "manufacturer": "Toyota",
+    "model": "Corolla 2.0",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.6,
+    "resaleValue": 105000.0
+  },
+  {
+    "id": "combustion-82",
+    "manufacturer": "Toyota",
+    "model": "Corolla 2.0",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.6,
+    "resaleValue": 111750.0
+  },
+  {
+    "id": "combustion-83",
+    "manufacturer": "Toyota",
+    "model": "Corolla 2.0",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.6,
+    "resaleValue": 118983.04
+  },
+  {
+    "id": "combustion-84",
+    "manufacturer": "Toyota",
+    "model": "Corolla 2.0",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.6,
+    "resaleValue": 126716.94
+  },
+  {
+    "id": "combustion-85",
+    "manufacturer": "Toyota",
+    "model": "Corolla 2.0",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.6,
+    "resaleValue": 134953.54
+  },
+  {
+    "id": "combustion-86",
+    "manufacturer": "Toyota",
+    "model": "Corolla 2.0",
+    "year": 2023,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.6,
+    "resaleValue": 143725.52
+  },
+  {
+    "id": "combustion-87",
+    "manufacturer": "Toyota",
+    "model": "Corolla 2.0",
+    "year": 2024,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.6,
+    "resaleValue": 153067.67
+  },
+  {
+    "id": "combustion-88",
+    "manufacturer": "Honda",
+    "model": "Civic 2.0",
+    "year": 2014,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.5,
+    "resaleValue": 78311.13
+  },
+  {
+    "id": "combustion-89",
+    "manufacturer": "Honda",
+    "model": "Civic 2.0",
+    "year": 2015,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.5,
+    "resaleValue": 83401.35
+  },
+  {
+    "id": "combustion-90",
+    "manufacturer": "Honda",
+    "model": "Civic 2.0",
+    "year": 2016,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.5,
+    "resaleValue": 88822.44
+  },
+  {
+    "id": "combustion-91",
+    "manufacturer": "Honda",
+    "model": "Civic 2.0",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.5,
+    "resaleValue": 94595.9
+  },
+  {
+    "id": "combustion-92",
+    "manufacturer": "Honda",
+    "model": "Civic 2.0",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.5,
+    "resaleValue": 99900.0
+  },
+  {
+    "id": "combustion-93",
+    "manufacturer": "Honda",
+    "model": "Civic 2.0",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.5,
+    "resaleValue": 107213.34
+  },
+  {
+    "id": "combustion-94",
+    "manufacturer": "Honda",
+    "model": "Civic 2.0",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.5,
+    "resaleValue": 114182.21
+  },
+  {
+    "id": "combustion-95",
+    "manufacturer": "Honda",
+    "model": "Civic 2.0",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.5,
+    "resaleValue": 121604.05
+  },
+  {
+    "id": "combustion-96",
+    "manufacturer": "Chevrolet",
+    "model": "Onix Plus 1.0",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.9,
+    "resaleValue": 70317.66
+  },
+  {
+    "id": "combustion-97",
+    "manufacturer": "Chevrolet",
+    "model": "Onix Plus 1.0",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.9,
+    "resaleValue": 73400.0
+  },
+  {
+    "id": "combustion-98",
+    "manufacturer": "Chevrolet",
+    "model": "Onix Plus 1.0",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.9,
+    "resaleValue": 78171.0
+  },
+  {
+    "id": "combustion-99",
+    "manufacturer": "Chevrolet",
+    "model": "Onix Plus 1.0",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.9,
+    "resaleValue": 83252.12
+  },
+  {
+    "id": "combustion-100",
+    "manufacturer": "Chevrolet",
+    "model": "Onix Plus 1.0",
+    "year": 2023,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.9,
+    "resaleValue": 88663.5
+  },
+  {
+    "id": "combustion-101",
+    "manufacturer": "Chevrolet",
+    "model": "Onix Plus 1.0",
+    "year": 2024,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.9,
+    "resaleValue": 94426.63
+  },
+  {
+    "id": "combustion-102",
+    "manufacturer": "Volkswagen",
+    "model": "Voyage 1.6",
+    "year": 2014,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.8,
+    "resaleValue": 39037.28
+  },
+  {
+    "id": "combustion-103",
+    "manufacturer": "Volkswagen",
+    "model": "Voyage 1.6",
+    "year": 2015,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.8,
+    "resaleValue": 41574.7
+  },
+  {
+    "id": "combustion-104",
+    "manufacturer": "Volkswagen",
+    "model": "Voyage 1.6",
+    "year": 2016,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.8,
+    "resaleValue": 44277.06
+  },
+  {
+    "id": "combustion-105",
+    "manufacturer": "Volkswagen",
+    "model": "Voyage 1.6",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.8,
+    "resaleValue": 47155.07
+  },
+  {
+    "id": "combustion-106",
+    "manufacturer": "Volkswagen",
+    "model": "Voyage 1.6",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.8,
+    "resaleValue": 49800.0
+  },
+  {
+    "id": "combustion-107",
+    "manufacturer": "Volkswagen",
+    "model": "Voyage 1.6",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.8,
+    "resaleValue": 53241.6
+  },
+  {
+    "id": "combustion-108",
+    "manufacturer": "Volkswagen",
+    "model": "Voyage 1.6",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.8,
+    "resaleValue": 56702.3
+  },
+  {
+    "id": "combustion-109",
+    "manufacturer": "Volkswagen",
+    "model": "Voyage 1.6",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.8,
+    "resaleValue": 60387.95
+  },
+  {
+    "id": "combustion-110",
+    "manufacturer": "Volkswagen",
+    "model": "Voyage 1.6",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.8,
+    "resaleValue": 64313.17
+  },
+  {
+    "id": "combustion-111",
+    "manufacturer": "Fiat",
+    "model": "Cronos 1.3",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.4,
+    "resaleValue": 55868.24
+  },
+  {
+    "id": "combustion-112",
+    "manufacturer": "Fiat",
+    "model": "Cronos 1.3",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.4,
+    "resaleValue": 59499.68
+  },
+  {
+    "id": "combustion-113",
+    "manufacturer": "Fiat",
+    "model": "Cronos 1.3",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.4,
+    "resaleValue": 63367.15
+  },
+  {
+    "id": "combustion-114",
+    "manufacturer": "Fiat",
+    "model": "Cronos 1.3",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.4,
+    "resaleValue": 67500.0
+  },
+  {
+    "id": "combustion-115",
+    "manufacturer": "Fiat",
+    "model": "Cronos 1.3",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.4,
+    "resaleValue": 71887.5
+  },
+  {
+    "id": "combustion-116",
+    "manufacturer": "Fiat",
+    "model": "Cronos 1.3",
+    "year": 2023,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.4,
+    "resaleValue": 76560.19
+  },
+  {
+    "id": "combustion-117",
+    "manufacturer": "Fiat",
+    "model": "Cronos 1.3",
+    "year": 2024,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.4,
+    "resaleValue": 81536.6
+  },
+  {
+    "id": "combustion-118",
+    "manufacturer": "Jeep",
+    "model": "Renegade 1.8",
+    "year": 2015,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.2,
+    "resaleValue": 61136.23
+  },
+  {
+    "id": "combustion-119",
+    "manufacturer": "Jeep",
+    "model": "Renegade 1.8",
+    "year": 2016,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.2,
+    "resaleValue": 65110.08
+  },
+  {
+    "id": "combustion-120",
+    "manufacturer": "Jeep",
+    "model": "Renegade 1.8",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.2,
+    "resaleValue": 69342.24
+  },
+  {
+    "id": "combustion-121",
+    "manufacturer": "Jeep",
+    "model": "Renegade 1.8",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.2,
+    "resaleValue": 73849.48
+  },
+  {
+    "id": "combustion-122",
+    "manufacturer": "Jeep",
+    "model": "Renegade 1.8",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.2,
+    "resaleValue": 79900.0
+  },
+  {
+    "id": "combustion-123",
+    "manufacturer": "Jeep",
+    "model": "Renegade 1.8",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.2,
+    "resaleValue": 85093.5
+  },
+  {
+    "id": "combustion-124",
+    "manufacturer": "Jeep",
+    "model": "Renegade 1.8",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.2,
+    "resaleValue": 90624.58
+  },
+  {
+    "id": "combustion-125",
+    "manufacturer": "Jeep",
+    "model": "Renegade 1.8",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.2,
+    "resaleValue": 96515.18
+  },
+  {
+    "id": "combustion-126",
+    "manufacturer": "Jeep",
+    "model": "Renegade 1.8",
+    "year": 2023,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.2,
+    "resaleValue": 102788.66
+  },
+  {
+    "id": "combustion-127",
+    "manufacturer": "Jeep",
+    "model": "Renegade 1.8",
+    "year": 2024,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.2,
+    "resaleValue": 109469.93
+  },
+  {
+    "id": "combustion-128",
+    "manufacturer": "Nissan",
+    "model": "Kicks 1.6",
+    "year": 2016,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 68576.12
+  },
+  {
+    "id": "combustion-129",
+    "manufacturer": "Nissan",
+    "model": "Kicks 1.6",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 73000.0
+  },
+  {
+    "id": "combustion-130",
+    "manufacturer": "Nissan",
+    "model": "Kicks 1.6",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 77750.0
+  },
+  {
+    "id": "combustion-131",
+    "manufacturer": "Nissan",
+    "model": "Kicks 1.6",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 82836.49
+  },
+  {
+    "id": "combustion-132",
+    "manufacturer": "Nissan",
+    "model": "Kicks 1.6",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 88500.0
+  },
+  {
+    "id": "combustion-133",
+    "manufacturer": "Nissan",
+    "model": "Kicks 1.6",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 94252.5
+  },
+  {
+    "id": "combustion-134",
+    "manufacturer": "Nissan",
+    "model": "Kicks 1.6",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 100378.91
+  },
+  {
+    "id": "combustion-135",
+    "manufacturer": "Nissan",
+    "model": "Kicks 1.6",
+    "year": 2023,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 106903.54
+  },
+  {
+    "id": "combustion-136",
+    "manufacturer": "Nissan",
+    "model": "Kicks 1.6",
+    "year": 2024,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.4,
+    "resaleValue": 113852.27
+  },
+  {
+    "id": "combustion-137",
+    "manufacturer": "Volkswagen",
+    "model": "T-Cross 1.0",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 87708.73
+  },
+  {
+    "id": "combustion-138",
+    "manufacturer": "Volkswagen",
+    "model": "T-Cross 1.0",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 93409.79
+  },
+  {
+    "id": "combustion-139",
+    "manufacturer": "Volkswagen",
+    "model": "T-Cross 1.0",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 99481.43
+  },
+  {
+    "id": "combustion-140",
+    "manufacturer": "Volkswagen",
+    "model": "T-Cross 1.0",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 105000.0
+  },
+  {
+    "id": "combustion-141",
+    "manufacturer": "Volkswagen",
+    "model": "T-Cross 1.0",
+    "year": 2023,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 111825.0
+  },
+  {
+    "id": "combustion-142",
+    "manufacturer": "Volkswagen",
+    "model": "T-Cross 1.0",
+    "year": 2024,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 119093.63
+  },
+  {
+    "id": "combustion-143",
+    "manufacturer": "Chevrolet",
+    "model": "Tracker 1.0 Turbo",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.2,
+    "resaleValue": 90337.53
+  },
+  {
+    "id": "combustion-144",
+    "manufacturer": "Chevrolet",
+    "model": "Tracker 1.0 Turbo",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.2,
+    "resaleValue": 96400.0
+  },
+  {
+    "id": "combustion-145",
+    "manufacturer": "Chevrolet",
+    "model": "Tracker 1.0 Turbo",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.2,
+    "resaleValue": 102666.0
+  },
+  {
+    "id": "combustion-146",
+    "manufacturer": "Chevrolet",
+    "model": "Tracker 1.0 Turbo",
+    "year": 2023,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.2,
+    "resaleValue": 109339.29
+  },
+  {
+    "id": "combustion-147",
+    "manufacturer": "Chevrolet",
+    "model": "Tracker 1.0 Turbo",
+    "year": 2024,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 11.2,
+    "resaleValue": 116446.34
+  },
+  {
+    "id": "combustion-148",
+    "manufacturer": "Renault",
+    "model": "Duster 1.6",
+    "year": 2014,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.8,
+    "resaleValue": 49755.77
+  },
+  {
+    "id": "combustion-149",
+    "manufacturer": "Renault",
+    "model": "Duster 1.6",
+    "year": 2015,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.8,
+    "resaleValue": 52989.9
+  },
+  {
+    "id": "combustion-150",
+    "manufacturer": "Renault",
+    "model": "Duster 1.6",
+    "year": 2016,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.8,
+    "resaleValue": 56434.24
+  },
+  {
+    "id": "combustion-151",
+    "manufacturer": "Renault",
+    "model": "Duster 1.6",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.8,
+    "resaleValue": 60102.46
+  },
+  {
+    "id": "combustion-152",
+    "manufacturer": "Renault",
+    "model": "Duster 1.6",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.8,
+    "resaleValue": 64000.0
+  },
+  {
+    "id": "combustion-153",
+    "manufacturer": "Renault",
+    "model": "Duster 1.6",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.8,
+    "resaleValue": 68160.0
+  },
+  {
+    "id": "combustion-154",
+    "manufacturer": "Renault",
+    "model": "Duster 1.6",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.8,
+    "resaleValue": 72590.4
+  },
+  {
+    "id": "combustion-155",
+    "manufacturer": "Renault",
+    "model": "Duster 1.6",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.8,
+    "resaleValue": 77308.78
+  },
+  {
+    "id": "combustion-156",
+    "manufacturer": "Renault",
+    "model": "Duster 1.6",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.8,
+    "resaleValue": 82333.85
+  },
+  {
+    "id": "combustion-157",
+    "manufacturer": "Renault",
+    "model": "Duster 1.6",
+    "year": 2023,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.8,
+    "resaleValue": 87685.55
+  },
+  {
+    "id": "combustion-158",
+    "manufacturer": "Renault",
+    "model": "Duster 1.6",
+    "year": 2024,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 10.8,
+    "resaleValue": 93385.11
+  },
+  {
+    "id": "combustion-159",
+    "manufacturer": "Fiat",
+    "model": "Strada 1.3/1.4",
+    "year": 2014,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 54523.36
+  },
+  {
+    "id": "combustion-160",
+    "manufacturer": "Fiat",
+    "model": "Strada 1.3/1.4",
+    "year": 2015,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 58067.38
+  },
+  {
+    "id": "combustion-161",
+    "manufacturer": "Fiat",
+    "model": "Strada 1.3/1.4",
+    "year": 2016,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 61841.76
+  },
+  {
+    "id": "combustion-162",
+    "manufacturer": "Fiat",
+    "model": "Strada 1.3/1.4",
+    "year": 2017,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 65861.47
+  },
+  {
+    "id": "combustion-163",
+    "manufacturer": "Fiat",
+    "model": "Strada 1.3/1.4",
+    "year": 2018,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 70142.47
+  },
+  {
+    "id": "combustion-164",
+    "manufacturer": "Fiat",
+    "model": "Strada 1.3/1.4",
+    "year": 2019,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 74701.73
+  },
+  {
+    "id": "combustion-165",
+    "manufacturer": "Fiat",
+    "model": "Strada 1.3/1.4",
+    "year": 2020,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 79557.34
+  },
+  {
+    "id": "combustion-166",
+    "manufacturer": "Fiat",
+    "model": "Strada 1.3/1.4",
+    "year": 2021,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 84900.0
+  },
+  {
+    "id": "combustion-167",
+    "manufacturer": "Fiat",
+    "model": "Strada 1.3/1.4",
+    "year": 2022,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 90418.5
+  },
+  {
+    "id": "combustion-168",
+    "manufacturer": "Fiat",
+    "model": "Strada 1.3/1.4",
+    "year": 2023,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 96295.7
+  },
+  {
+    "id": "combustion-169",
+    "manufacturer": "Fiat",
+    "model": "Strada 1.3/1.4",
+    "year": 2024,
+    "fuelType": "gasoline",
+    "consumptionKmPerLiter": 12.1,
+    "resaleValue": 102554.92
+  }
+]

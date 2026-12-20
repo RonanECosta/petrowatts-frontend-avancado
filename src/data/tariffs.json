@@ -1,0 +1,137 @@
+[
+  {
+    "stateCode": "RN",
+    "fuelPricePerLiter": 6.185,
+    "electricPricePerKwh": 1.02
+  },
+  {
+    "stateCode": "PB",
+    "fuelPricePerLiter": 6.24,
+    "electricPricePerKwh": 0.94
+  },
+  {
+    "stateCode": "PI",
+    "fuelPricePerLiter": 6.295,
+    "electricPricePerKwh": 1.37
+  },
+  {
+    "stateCode": "GO",
+    "fuelPricePerLiter": 6.306,
+    "electricPricePerKwh": 1.24
+  },
+  {
+    "stateCode": "MG",
+    "fuelPricePerLiter": 6.307,
+    "electricPricePerKwh": 1.16
+  },
+  {
+    "stateCode": "RS",
+    "fuelPricePerLiter": 6.363,
+    "electricPricePerKwh": 1.2
+  },
+  {
+    "stateCode": "SP",
+    "fuelPricePerLiter": 6.37,
+    "electricPricePerKwh": 0.94
+  },
+  {
+    "stateCode": "SC",
+    "fuelPricePerLiter": 6.384,
+    "electricPricePerKwh": 0.96
+  },
+  {
+    "stateCode": "AP",
+    "fuelPricePerLiter": 6.39,
+    "electricPricePerKwh": 1.06
+  },
+  {
+    "stateCode": "MA",
+    "fuelPricePerLiter": 6.417,
+    "electricPricePerKwh": 1.22
+  },
+  {
+    "stateCode": "DF",
+    "fuelPricePerLiter": 6.5,
+    "electricPricePerKwh": 1.0
+  },
+  {
+    "stateCode": "PR",
+    "fuelPricePerLiter": 6.523,
+    "electricPricePerKwh": 1.0
+  },
+  {
+    "stateCode": "PE",
+    "fuelPricePerLiter": 6.544,
+    "electricPricePerKwh": 1.06
+  },
+  {
+    "stateCode": "BA",
+    "fuelPricePerLiter": 6.584,
+    "electricPricePerKwh": 1.17
+  },
+  {
+    "stateCode": "MS",
+    "fuelPricePerLiter": 6.602,
+    "electricPricePerKwh": 1.25
+  },
+  {
+    "stateCode": "ES",
+    "fuelPricePerLiter": 6.609,
+    "electricPricePerKwh": 1.07
+  },
+  {
+    "stateCode": "AL",
+    "fuelPricePerLiter": 6.642,
+    "electricPricePerKwh": 1.15
+  },
+  {
+    "stateCode": "MT",
+    "fuelPricePerLiter": 6.67,
+    "electricPricePerKwh": 1.14
+  },
+  {
+    "stateCode": "CE",
+    "fuelPricePerLiter": 6.682,
+    "electricPricePerKwh": 0.93
+  },
+  {
+    "stateCode": "RJ",
+    "fuelPricePerLiter": 6.69,
+    "electricPricePerKwh": 1.13
+  },
+  {
+    "stateCode": "PA",
+    "fuelPricePerLiter": 6.699,
+    "electricPricePerKwh": 1.36
+  },
+  {
+    "stateCode": "TO",
+    "fuelPricePerLiter": 6.73,
+    "electricPricePerKwh": 1.31
+  },
+  {
+    "stateCode": "SE",
+    "fuelPricePerLiter": 6.778,
+    "electricPricePerKwh": 1.0
+  },
+  {
+    "stateCode": "AM",
+    "fuelPricePerLiter": 7.24,
+    "electricPricePerKwh": 1.16
+  },
+  {
+    "stateCode": "RO",
+    "fuelPricePerLiter": 7.372,
+    "electricPricePerKwh": 1.12
+  },
+  {
+    "stateCode": "RR",
+    "fuelPricePerLiter": 7.57,
+    "electricPricePerKwh": 1.04
+  },
+  {
+    "stateCode": "AC",
+    "fuelPricePerLiter": 7.715,
+    "electricPricePerKwh": 1.16
+  }
+]

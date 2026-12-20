@@ -1,0 +1,377 @@
+[
+  {
+    "id": "electric-1-dolphin-mini-4l",
+    "manufacturer": "BYD",
+    "model": "Dolphin Mini 4L",
+    "purchasePrice": 119800.0,
+    "consumptionMjPerKm": 0.41,
+    "comfortIndex": 51,
+    "performanceIndex": 25,
+    "autonomyIndex": 56,
+    "powerHp": 75,
+    "autonomyKm": 280.0,
+    "batteryCapacityKwh": 38.0,
+    "trunkCapacityLiters": 230,
+    "requiresInfrastructure": false,
+    "accessories": [
+      {
+        "id": 1,
+        "name": "Central Multimidia (Pol.)",
+        "value": 10.2
+      },
+      {
+        "id": 2,
+        "name": "Pontos ISOFIX (Qtd)",
+        "value": 2.0
+      },
+      {
+        "id": 3,
+        "name": "Airbags de Cabine (Qtd)",
+        "value": 4.0
+      },
+      {
+        "id": 5,
+        "name": "Cameras de Estacionamento (Qtd Lentes)",
+        "value": 1.0
+      }
+    ],
+    "imageUrl": "/vehicles/byd-dolphin-mini.png"
+  },
+  {
+    "id": "electric-2-dolphin-mini-5l",
+    "manufacturer": "BYD",
+    "model": "Dolphin Mini 5L",
+    "purchasePrice": 121800.0,
+    "consumptionMjPerKm": 0.41,
+    "comfortIndex": 57,
+    "performanceIndex": 25,
+    "autonomyIndex": 56,
+    "powerHp": 75,
+    "autonomyKm": 280.0,
+    "batteryCapacityKwh": 38.0,
+    "trunkCapacityLiters": 230,
+    "requiresInfrastructure": false,
+    "accessories": [
+      {
+        "id": 1,
+        "name": "Central Multimidia (Pol.)",
+        "value": 10.2
+      },
+      {
+        "id": 2,
+        "name": "Pontos ISOFIX (Qtd)",
+        "value": 2.0
+      },
+      {
+        "id": 3,
+        "name": "Airbags de Cabine (Qtd)",
+        "value": 6.0
+      },
+      {
+        "id": 5,
+        "name": "Cameras de Estacionamento (Qtd Lentes)",
+        "value": 1.0
+      }
+    ],
+    "imageUrl": "/vehicles/byd-dolphin-mini-5l.png"
+  },
+  {
+    "id": "electric-3-dolphin-gs",
+    "manufacturer": "BYD",
+    "model": "Dolphin GS",
+    "purchasePrice": 149800.0,
+    "consumptionMjPerKm": 0.42,
+    "comfortIndex": 74,
+    "performanceIndex": 32,
+    "autonomyIndex": 58,
+    "powerHp": 95,
+    "autonomyKm": 291.0,
+    "batteryCapacityKwh": 44.9,
+    "trunkCapacityLiters": 345,
+    "requiresInfrastructure": true,
+    "accessories": [
+      {
+        "id": 1,
+        "name": "Central Multimidia (Pol.)",
+        "value": 12.8
+      },
+      {
+        "id": 2,
+        "name": "Pontos ISOFIX (Qtd)",
+        "value": 2.0
+      },
+      {
+        "id": 3,
+        "name": "Airbags de Cabine (Qtd)",
+        "value": 6.0
+      },
+      {
+        "id": 5,
+        "name": "Cameras de Estacionamento (Qtd Lentes)",
+        "value": 4.0
+      }
+    ],
+    "imageUrl": "/vehicles/byd-dolphin-gs.png"
+  },
+  {
+    "id": "electric-4-dolphin-plus",
+    "manufacturer": "BYD",
+    "model": "Dolphin Plus",
+    "purchasePrice": 184800.0,
+    "consumptionMjPerKm": 0.44,
+    "comfortIndex": 89,
+    "performanceIndex": 68,
+    "autonomyIndex": 62,
+    "powerHp": 204,
+    "autonomyKm": 310.0,
+    "batteryCapacityKwh": 60.5,
+    "trunkCapacityLiters": 345,
+    "requiresInfrastructure": true,
+    "accessories": [
+      {
+        "id": 1,
+        "name": "Central Multimidia (Pol.)",
+        "value": 12.8
+      },
+      {
+        "id": 2,
+        "name": "Pontos ISOFIX (Qtd)",
+        "value": 2.0
+      },
+      {
+        "id": 3,
+        "name": "Airbags de Cabine (Qtd)",
+        "value": 6.0
+      },
+      {
+        "id": 4,
+        "name": "Teto Solar (m2)",
+        "value": 1.1
+      },
+      {
+        "id": 5,
+        "name": "Cameras de Estacionamento (Qtd Lentes)",
+        "value": 4.0
+      }
+    ],
+    "imageUrl": "/vehicles/byd-dolphin-plus.png"
+  },
+  {
+    "id": "electric-5-ora-03-skin",
+    "manufacturer": "GWM",
+    "model": "Ora 03 Skin",
+    "purchasePrice": 150000.0,
+    "consumptionMjPerKm": 0.44,
+    "comfortIndex": 61,
+    "performanceIndex": 57,
+    "autonomyIndex": 46,
+    "powerHp": 171,
+    "autonomyKm": 232.0,
+    "batteryCapacityKwh": 48.0,
+    "trunkCapacityLiters": 228,
+    "requiresInfrastructure": true,
+    "accessories": [
+      {
+        "id": 1,
+        "name": "Central Multimidia (Pol.)",
+        "value": 10.25
+      },
+      {
+        "id": 2,
+        "name": "Pontos ISOFIX (Qtd)",
+        "value": 2.0
+      },
+      {
+        "id": 3,
+        "name": "Airbags de Cabine (Qtd)",
+        "value": 7.0
+      },
+      {
+        "id": 5,
+        "name": "Cameras de Estacionamento (Qtd Lentes)",
+        "value": 1.0
+      }
+    ],
+    "imageUrl": "/vehicles/gwm-ora-03.png"
+  },
+  {
+    "id": "electric-6-ora-03-gt",
+    "manufacturer": "GWM",
+    "model": "Ora 03 GT",
+    "purchasePrice": 184000.0,
+    "consumptionMjPerKm": 0.48,
+    "comfortIndex": 87,
+    "performanceIndex": 57,
+    "autonomyIndex": 64,
+    "powerHp": 171,
+    "autonomyKm": 319.0,
+    "batteryCapacityKwh": 63.0,
+    "trunkCapacityLiters": 228,
+    "requiresInfrastructure": true,
+    "accessories": [
+      {
+        "id": 1,
+        "name": "Central Multimidia (Pol.)",
+        "value": 10.25
+      },
+      {
+        "id": 2,
+        "name": "Pontos ISOFIX (Qtd)",
+        "value": 2.0
+      },
+      {
+        "id": 3,
+        "name": "Airbags de Cabine (Qtd)",
+        "value": 7.0
+      },
+      {
+        "id": 4,
+        "name": "Teto Solar (m2)",
+        "value": 1.2
+      },
+      {
+        "id": 5,
+        "name": "Cameras de Estacionamento (Qtd Lentes)",
+        "value": 4.0
+      }
+    ],
+    "imageUrl": "/vehicles/gwm-ora-03-gt.png"
+  },
+  {
+    "id": "electric-7-kwid-e-tech",
+    "manufacturer": "Renault",
+    "model": "Kwid E-Tech",
+    "purchasePrice": 99990.0,
+    "consumptionMjPerKm": 0.44,
+    "comfortIndex": 45,
+    "performanceIndex": 22,
+    "autonomyIndex": 37,
+    "powerHp": 65,
+    "autonomyKm": 185.0,
+    "batteryCapacityKwh": 26.8,
+    "trunkCapacityLiters": 290,
+    "requiresInfrastructure": false,
+    "accessories": [
+      {
+        "id": 1,
+        "name": "Central Multimidia (Pol.)",
+        "value": 7.0
+      },
+      {
+        "id": 2,
+        "name": "Pontos ISOFIX (Qtd)",
+        "value": 2.0
+      },
+      {
+        "id": 3,
+        "name": "Airbags de Cabine (Qtd)",
+        "value": 6.0
+      }
+    ],
+    "imageUrl": "/vehicles/renault-kwid-e-tech.png"
+  },
+  {
+    "id": "electric-8-megane-e-tech",
+    "manufacturer": "Renault",
+    "model": "Megane E-Tech",
+    "purchasePrice": 135990.0,
+    "consumptionMjPerKm": 0.52,
+    "comfortIndex": 75,
+    "performanceIndex": 38,
+    "autonomyIndex": 60,
+    "powerHp": 115,
+    "autonomyKm": 298.0,
+    "batteryCapacityKwh": 52.0,
+    "trunkCapacityLiters": 332,
+    "requiresInfrastructure": true,
+    "accessories": [
+      {
+        "id": 1,
+        "name": "Central Multimidia (Pol.)",
+        "value": 12.0
+      },
+      {
+        "id": 2,
+        "name": "Pontos ISOFIX (Qtd)",
+        "value": 2.0
+      },
+      {
+        "id": 3,
+        "name": "Airbags de Cabine (Qtd)",
+        "value": 7.0
+      },
+      {
+        "id": 5,
+        "name": "Cameras de Estacionamento (Qtd Lentes)",
+        "value": 4.0
+      }
+    ],
+    "imageUrl": "/vehicles/renault-megane-e-tech.png"
+  },
+  {
+    "id": "electric-9-e-js1",
+    "manufacturer": "JAC",
+    "model": "E-JS1",
+    "purchasePrice": 145900.0,
+    "consumptionMjPerKm": 0.48,
+    "comfortIndex": 41,
+    "performanceIndex": 21,
+    "autonomyIndex": 41,
+    "powerHp": 62,
+    "autonomyKm": 205.0,
+    "batteryCapacityKwh": 30.2,
+    "trunkCapacityLiters": 250,
+    "requiresInfrastructure": false,
+    "accessories": [
+      {
+        "id": 1,
+        "name": "Central Multimidia (Pol.)",
+        "value": 10.25
+      },
+      {
+        "id": 2,
+        "name": "Pontos ISOFIX (Qtd)",
+        "value": 2.0
+      },
+      {
+        "id": 3,
+        "name": "Airbags de Cabine (Qtd)",
+        "value": 2.0
+      }
+    ],
+    "imageUrl": "/vehicles/jac-e-js1.png"
+  },
+  {
+    "id": "electric-10-icar",
+    "manufacturer": "Caoa Chery",
+    "model": "iCar",
+    "purchasePrice": 132990.0,
+    "consumptionMjPerKm": 0.43,
+    "comfortIndex": 41,
+    "performanceIndex": 20,
+    "autonomyIndex": 32,
+    "powerHp": 61,
+    "autonomyKm": 161.0,
+    "batteryCapacityKwh": 25.0,
+    "trunkCapacityLiters": 166,
+    "requiresInfrastructure": false,
+    "accessories": [
+      {
+        "id": 1,
+        "name": "Central Multimidia (Pol.)",
+        "value": 10.25
+      },
+      {
+        "id": 2,
+        "name": "Pontos ISOFIX (Qtd)",
+        "value": 2.0
+      },
+      {
+        "id": 3,
+        "name": "Airbags de Cabine (Qtd)",
+        "value": 2.0
+      }
+    ],
+    "imageUrl": "/vehicles/caoa-cherry-icar.png"
+  }
+]
