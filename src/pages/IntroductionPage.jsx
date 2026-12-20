@@ -1,4 +1,5 @@
 import { useNavigate } from 'react-router-dom';
+import electricVehiclesImage from '../assets/img/veiculos-eletricos.png';
 
 export default function IntroductionPage() {
   const navigate = useNavigate();
@@ -20,6 +21,11 @@ export default function IntroductionPage() {
           economia. E mesmo se demorar para compensar financeiramente, saiba que
           desde já você estará fazendo do mundo um lugar melhor.
         </p>
+        <img
+          className="intro-vehicles-image"
+          src={electricVehiclesImage}
+          alt="Cinco veículos elétricos alinhados sobre um grafismo verde."
+        />
         <button className="primary-button" type="button" onClick={() => navigate('/veiculo-atual')}>
           Iniciar
         </button>

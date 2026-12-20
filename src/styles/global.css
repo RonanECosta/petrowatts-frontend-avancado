@@ -51,12 +51,10 @@ a {
 }
 
 .brand-mark {
-    display: grid;
-    place-items: center;
+    display: block;
     width: 38px;
     height: 38px;
-    color: #43a858;
-    font-size: 1.3rem
+    object-fit: contain
 }
 
 .topbar nav {
@@ -158,6 +156,15 @@ h1 {
     color: #566a61;
     font-size: .98rem;
     line-height: 1.7
+}
+
+.intro-vehicles-image {
+    display: block;
+    width: 100%;
+    max-height: 190px;
+    margin: 18px auto 0;
+    object-fit: contain;
+    object-position: center
 }
 
 .intro-copy .primary-button {
@@ -541,6 +548,11 @@ h1 {
     color: white
 }
 
+.metric-card.cost-card-highlight {
+    border-color: #9fbd9e;
+    background: #edf4e9
+}
+
 .metric-card strong {
     font-size: clamp(1.45rem, 3vw, 2.2rem)
 }
@@ -557,6 +569,94 @@ h1 {
 
 .score-card {
     min-height: 110px
+}
+
+.initial-cost-card {
+    align-items: flex-start;
+    justify-content: space-between
+}
+
+.initial-cost-breakdown {
+    display: grid;
+    gap: 4px
+}
+
+.initial-cost-breakdown small {
+    line-height: 1.35
+}
+
+.vehicle-photo-card {
+    align-items: stretch;
+    justify-content: flex-start
+}
+
+.vehicle-photo-card img {
+    width: 100%;
+    height: 128px;
+    object-fit: contain
+}
+
+.vehicle-photo-name {
+    text-align: center
+}
+
+.vehicle-photo-name,
+.vehicle-details-title,
+.vehicle-accessories-title {
+    color: #18322a;
+    font-weight: 700
+}
+
+.vehicle-photo-placeholder {
+    display: grid;
+    width: 100%;
+    height: 128px;
+    place-items: center;
+    margin: 0;
+    border-radius: 12px;
+    background: #eff4ed;
+    color: #73837b;
+    font-size: .9rem
+}
+
+.vehicle-indicators {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px
+}
+
+.vehicle-indicator {
+    display: grid;
+    gap: 6px
+}
+
+.vehicle-indicator > span {
+    font-size: .88rem
+}
+
+.accessory-list {
+    display: grid;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none
+}
+
+.accessory-list li {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: .82rem
+}
+
+.accessory-list li span {
+    color: #73837b
+}
+
+.metric-card .accessory-list li strong {
+    flex-shrink: 0;
+    font-size: .82rem
 }
 
 .not-found {

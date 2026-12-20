@@ -1,9 +1,16 @@
 import { Link, useParams } from 'react-router-dom';
-import ComparisonSummary from '../components/ComparisonSummary';
+import DashboardCards from '../components/DashboardCards';
 import FeedbackMessage from '../components/FeedbackMessage';
 import useLocalData from '../hooks/useLocalData';
 import useVehicleUsage from '../hooks/useVehicleUsage';
-import { calculateCombustionMonthlyCost, calculateElectricMonthlyCost, calculateMonthlySavings, calculatePayback } from '../utils/calculations';
+import {
+    INFRASTRUCTURE_COST_ESTIMATE,
+    calculateCombustionMonthlyCost,
+    calculateElectricMonthlyCost,
+    calculateInitialExchangeCost,
+    calculateMonthlySavings,
+    calculatePayback,
+} from '../utils/calculations';
 
 export default function DashboardPage() {
     const { veiculoId } = useParams();
@@ -26,11 +33,28 @@ export default function DashboardPage() {
     const combustion = calculateCombustionMonthlyCost(Number(usage.monthlyMileageKm), fossilVehicle.consumptionKmPerLiter, tariff.fuelPricePerLiter);
     const electric = calculateElectricMonthlyCost(Number(usage.monthlyMileageKm), electricVehicle.consumptionMjPerKm, tariff.electricPricePerKwh);
     const savings = calculateMonthlySavings(combustion, electric);
-    const payback = calculatePayback(electricVehicle.purchasePrice, savings);
+    const infrastructureCost = electricVehicle.requiresInfrastructure ? INFRASTRUCTURE_COST_ESTIMATE : 0;
+    const exchangeCost = calculateInitialExchangeCost(electricVehicle.purchasePrice, fossilVehicle.resaleValue, infrastructureCost);
+    const payback = calculatePayback(exchangeCost, savings);
     return (
         <section className="page dashboard-page">
             <div className="dashboard-heading"><div><p className="eyebrow">Comparativo mensal</p><h1>{fossilVehicle.model} para {electricVehicle.manufacturer} {electricVehicle.model}</h1></div><Link className="secondary-button" to="/veiculos-eletricos">Alterar opção</Link></div>
-            <ComparisonSummary comparison={{ combustionMonthlyCost: combustion, electricMonthlyCost: electric, monthlySavings: savings, paybackMonths: payback, comfortIndex: electricVehicle.comfortIndex, performanceIndex: electricVehicle.performanceIndex }} />
+            <DashboardCards comparison={{
+                combustionMonthlyCost: combustion,
+                electricMonthlyCost: electric,
+                monthlySavings: savings,
+                exchangeCost,
+                electricPurchasePrice: electricVehicle.purchasePrice,
+                fossilResaleValue: fossilVehicle.resaleValue,
+                infrastructureCost,
+                paybackMonths: payback,
+                comfortIndex: electricVehicle.comfortIndex,
+                performanceIndex: electricVehicle.performanceIndex,
+                accessories: electricVehicle.accessories,
+                imageUrl: electricVehicle.imageUrl,
+                manufacturer: electricVehicle.manufacturer,
+                model: electricVehicle.model,
+            }} />
         </section>
     );
 }
