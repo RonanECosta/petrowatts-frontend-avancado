@@ -245,7 +245,8 @@ h1 {
     font-size: .82rem
 }
 
-.vehicle-form > .primary-button {
+.vehicle-form>.primary-button,
+.cost-estimate .primary-button {
     justify-self: center;
     min-height: 40px;
     padding: 9px 24px;
@@ -266,7 +267,7 @@ h1 {
     border-top: 1px solid #dfc9ba
 }
 
-.cost-estimate > .eyebrow {
+.cost-estimate>.eyebrow {
     margin: 0;
     text-align: center
 }
@@ -303,13 +304,6 @@ h1 {
 .cost-card-highlight {
     border-color: #9fbd9e;
     background: #edf4e9
-}
-
-.cost-estimate .secondary-button {
-    justify-self: center;
-    min-height: 38px;
-    padding: 8px 14px;
-    border-radius: 5px
 }
 
 .bottom-nav {
@@ -567,6 +561,11 @@ h1 {
     color: #bed1c6
 }
 
+.metric-card .tooltip,
+.metric-card.accent .tooltip {
+    color: white
+}
+
 .score-card {
     min-height: 110px
 }
@@ -630,7 +629,7 @@ h1 {
     gap: 6px
 }
 
-.vehicle-indicator > span {
+.vehicle-indicator>span {
     font-size: .88rem
 }
 

@@ -38,6 +38,12 @@ const BRAZILIAN_STATES = [
     ['TO', 'Tocantins'],
 ];
 
+function formatTariffPrice(value, unit) {
+    const price = Number(value);
+    if (value == null || value === '' || !Number.isFinite(price)) return 'Indisponível';
+    return `R$ ${price.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 3 })} / ${unit}`;
+}
+
 export default function VehicleDataPage() {
     const { data, loading, error } = useLocalData();
     const [usage, setUsage] = useVehicleUsage();
@@ -93,7 +99,7 @@ export default function VehicleDataPage() {
                 </div>
                 {usage.stateCode && !selectedTariff?.fuelPricePerLiter && (
                     <p className="tariff-note" role="status">
-                        A UF está disponível, mas ainda não há preço local de combustível para calcular o custo.
+                        A UF {usage.stateCode} não possui preço local de combustível para calcular o custo.
                     </p>
                 )}
                 <button type="submit" className="primary-button">Calcular</button>
@@ -113,8 +119,16 @@ export default function VehicleDataPage() {
                                 <span>Custo mensal estimado</span>
                                 <strong>{formatCurrency(usage.monthlyCost)}</strong>
                             </article>
+                            <article className="cost-card">
+                                <span>Preço combustível ({usage.stateCode})</span>
+                                <strong>{formatTariffPrice(selectedTariff?.fuelPricePerLiter, 'L')}</strong>
+                            </article>
+                            <article className="cost-card">
+                                <span>Preço energia elétrica ({usage.stateCode})</span>
+                                <strong>{formatTariffPrice(selectedTariff?.electricPricePerKwh, 'kWh')}</strong>
+                            </article>
                         </div>
-                        <button type="button" className="secondary-button" onClick={() => navigate('/veiculos-eletricos')}>
+                        <button type="button" className="primary-button" onClick={() => navigate('/veiculos-eletricos')}>
                             Ver veículos elétricos
                         </button>
                     </section>
